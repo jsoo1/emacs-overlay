@@ -205,6 +205,8 @@ in
 
   inherit emacs-igc emacs-igc-pgtk;
 
+  inherit mkGitEmacs;
+
   emacsWithPackagesFromUsePackage = import ../elisp.nix { pkgs = self; };
 
   emacsWithPackagesFromPackageRequires = import ../packreq.nix { pkgs = self; };
